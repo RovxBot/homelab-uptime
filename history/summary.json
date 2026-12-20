@@ -49,7 +49,7 @@
     "time": 129,
     "timeDay": 94,
     "timeWeek": 128,
-    "timeMonth": 139,
+    "timeMonth": 134,
     "timeYear": 129,
     "dailyMinutesDown": {
       "2026-07-19": 7,
@@ -90,7 +90,7 @@
     "time": 59,
     "timeDay": 52,
     "timeWeek": 62,
-    "timeMonth": 62,
+    "timeMonth": 60,
     "timeYear": 59,
     "dailyMinutesDown": {}
   },
@@ -144,7 +144,7 @@
     "time": 144,
     "timeDay": 128,
     "timeWeek": 125,
-    "timeMonth": 147,
+    "timeMonth": 146,
     "timeYear": 144,
     "dailyMinutesDown": {
       "2026-07-19": 6,
@@ -165,7 +165,7 @@
     "time": 229,
     "timeDay": 224,
     "timeWeek": 219,
-    "timeMonth": 235,
+    "timeMonth": 237,
     "timeYear": 229,
     "dailyMinutesDown": {
       "2026-08-05": 216,
@@ -179,21 +179,21 @@
     "url": "https://immich.cooked.beer",
     "icon": "https://icons.duckduckgo.com/ip3/immich.cooked.beer.ico",
     "slug": "immich",
-    "status": "down",
-    "uptime": "99.79%",
-    "uptimeDay": "81.54%",
-    "uptimeWeek": "97.36%",
-    "uptimeMonth": "99.39%",
-    "uptimeYear": "99.79%",
-    "time": 206,
-    "timeDay": 77,
-    "timeWeek": 102,
-    "timeMonth": 119,
-    "timeYear": 206,
+    "status": "up",
+    "uptime": "99.67%",
+    "uptimeDay": "64.49%",
+    "uptimeWeek": "94.93%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "99.67%",
+    "time": 205,
+    "timeDay": 91,
+    "timeWeek": 104,
+    "timeMonth": 120,
+    "timeYear": 205,
     "dailyMinutesDown": {
       "2026-10-15": 83,
       "2026-10-14": 123,
-      "2026-12-20": 234,
+      "2026-12-20": 480,
       "2026-12-19": 31
     }
   },
@@ -211,7 +211,7 @@
     "time": 112,
     "timeDay": 93,
     "timeWeek": 89,
-    "timeMonth": 97,
+    "timeMonth": 98,
     "timeYear": 112,
     "dailyMinutesDown": {
       "2026-07-22": 329
@@ -249,7 +249,7 @@
     "time": 204,
     "timeDay": 228,
     "timeWeek": 182,
-    "timeMonth": 276,
+    "timeMonth": 278,
     "timeYear": 204,
     "dailyMinutesDown": {}
   }
