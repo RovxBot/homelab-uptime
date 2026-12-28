@@ -1,7 +1,7 @@
 url: https://vault.cooked.beer
-status: up
-code: 200
-responseTime: 294
-lastUpdated: 2026-12-28T02:44:54.340Z
+status: down
+code: 530
+responseTime: 39
+lastUpdated: 2026-12-28T07:27:15.764Z
 startTime: 2026-07-19T08:53:47.766Z
 generator: Upptime <https://github.com/upptime/upptime>
